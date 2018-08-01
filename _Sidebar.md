@@ -1,5 +1,5 @@
  [Introduction](introduction.md) 
- [ What is CÂ·Wayv?](introduction-what-is-C-Wayv.md) 
+ [ What is C·Wayv?](introduction-what-is-C-Wayv.md) 
  [Getting Started](introduction-getting-started.md) 
  [Required tools](required-tools.md) 
  [First use of Cwc](use-cwc.md) 
