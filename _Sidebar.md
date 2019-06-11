@@ -1,5 +1,5 @@
  * [Home](Home.md) 
- * [Getting Started](introduction-getting-started.md) 
+ * [Getting Started](Getting started) 
  * [Required tools](required-tools.md) 
  * [First use of Cwc](use-cwc.md) 
  * [Types](types.md) 
