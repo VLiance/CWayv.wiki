@@ -3,9 +3,9 @@
 
 Based on **_C++_**, acting like an overlay, it's possible to mix **C~/C++**. You can also interact with  **_GLSL_** and  **_Javascript_**, in a single file, variables from different languages are inter-accessible.
 
- **_C~_** is strongly typed to have robust code and best performances. Main goal is to easily have a single code-base which compiles to multiple targets.\\
+ **_C~_** is strongly typed to have robust code and best performances. Main goal is to easily have a single code-base which compiles to multiple targets.
 
-It use the powerful [Cwc](https://github.com/VLiance/Cwc) intelligent compiler, which achieve outstanding performances using highly optimized  **_C++_** compiler in backend. 
+It use the powerful **[Cwc](https://github.com/VLiance/Cwc)** intelligent compiler, which achieve outstanding performances using highly optimized  **_C++_** compiler in backend. 
 
 Also this provide the ability to generate any platform output binary since a multitude of backend toolchain can be selected.
 
