@@ -1,3 +1,5 @@
+## The [**_C·Wayv_**](https://github.com/VLiance/CWayv/wiki/Home/_edit) language reference
+***
 **_C·Wayv_** consists of a high-level programming language, inspired of Action Script \& Haxe like language, usually symbolized with a tilde '**_C~_**'
 
 
