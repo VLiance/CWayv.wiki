@@ -9,4 +9,4 @@ It use the powerful [Cwc](https://github.com/VLiance/Cwc) intelligent compiler, 
 
 Also this provide the ability to generate any platform output binary since a multitude of backend toolchain can be selected.
 
-Currently, there is the available [toolchains](https://github.com/VLianceTool) :
+Currently, these [toolchains](https://github.com/VLianceTool) are available:
