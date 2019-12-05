@@ -1,8 +1,6 @@
 In a text editor, make a file with the extension .cwMake
 
-```Csound
-;Register Cwc before using a .cwMake
->
+```diff
 ;First, set a Toolchain, (VLianceTool/LibRT) is the default one
 -{_wToolchain}= VLianceTool/LibRT
 >
