@@ -9,7 +9,7 @@ In a text editor, make a file with the extension .cwMake
 -L src_(Demo)/ -e src_(Demo)/MainEntry.cw -o obj/cw/ -#Obj=>{aCwObj}
  >
 ;Compile the Files List and use the Toolchain C++ compiler to get obj file
--c {aCwObj} -o obj/cpp_{[Test](ssss)}_{_sOpt}/cwObj/ -I obj/cw/
+-c {aCwObj} -o obj/cpp_{_sPlatform}_{_sOpt}/cwObj/ -I obj/cw/
  >
 ;Build GZE Library, which  as is own cwc Makefile
 -#Build VLiance/GZE/v1.0 -#To obj/cpp_{_sPlatform}_{_sOpt}/GZE/LibGZE/ -I obj/cw/
