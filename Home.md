@@ -20,5 +20,5 @@ Toolchain  | From  | Target
 libRT(Debian) | Linux | Linux, Window
 
 ***
-### Next: [Getting Started](https://github.com/VLiance/CWayv/wiki/Getting-started)
+### [Getting Started >>](https://github.com/VLiance/CWayv/wiki/Getting-started)
 ***
