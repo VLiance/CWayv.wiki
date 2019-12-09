@@ -4,3 +4,8 @@ Just clone the last [Cwc version](https://github.com/VLiance/Cwc.git) or grab a 
  
 _Note: We suggest to put it somewhere with a path that was not too long, with no 'white space' and that have enough space to extract the Toolchains._
 
+On the first use of **Cwc.exe**, it will associate the file extention _**.cwMake**_. 
+
+These files type are used to build a project, usually executing a **cwMake** file will build your final binary, whiteout hassle, getting the resquired _ToolChain_ and _Libs_ for you.
+
+![](https://vliance.github.io/CWayv/wiki_rc/Config.png)
