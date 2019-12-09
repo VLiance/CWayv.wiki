@@ -6,6 +6,6 @@ _Note: We suggest to put it somewhere with a path that was not too long, with no
 
 On the first use of **Cwc.exe**, it will associate the file extention _**.cwMake**_. 
 
-These files type are used to build a project, usually executing a **cwMake** file will build your final binary, whiteout hassle, getting the resquired _ToolChain_ and _Libs_ for you.
+These files type are used to build a project, usually executing a **cwMake** file will build your final binary, without hassle, getting and configuring the required _ToolChain_ and _Libs_ for you.
 
 ![](https://github.com/VLiance/CWayv/blob/master/wiki_rc/Config.png)
