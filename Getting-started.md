@@ -8,4 +8,4 @@ On the first use of **Cwc.exe**, it will associate the file extention _**.cwMake
 
 These files type are used to build a project, usually executing a **cwMake** file will build your final binary, whiteout hassle, getting the resquired _ToolChain_ and _Libs_ for you.
 
-![](https://vliance.github.io/CWayv/wiki_rc/Config.png)
+![](https://github.com/VLiance/CWayv/blob/master/wiki_rc/Config.png)
