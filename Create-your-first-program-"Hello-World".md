@@ -23,7 +23,9 @@ In a text editor, make a file with this content:
 ````
 Then save this to a file with the extension .cwMake (e.g. **HelloWorld.cwMake**)
 
-This is a list of sequential instructions to build your project. Each instruction is like a **standard compiler command line**, usually see in C++ compiler like gcc, clang. But with some important additions like building files by folder, using variables, looking for modified files and its dependencies and some directives.
+This is a list of sequential instructions to build your project. 
+
+Each instruction is like a **standard compiler command line**, usually see in C++ compiler like GCC, Clang, but with some important additions: building files by folder, using variables, looking for modified files and its dependencies and some directives.
 
 ## Step by Step
 
