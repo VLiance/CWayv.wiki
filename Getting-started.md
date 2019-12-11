@@ -11,7 +11,7 @@ _You can also perform the file association in the "Config" menu:_
 
 These files type are used to build a project, usually executing a **cwMake** file will build your final binary, without hassle, getting and configuring the required _ToolChain_ and _Libs_ for you.
 
-Now you can try some C++ projects using Cwc [here](https://github.com/cwc-test)
+Now you can try some C++ projects using Cwc [here](https://github.com/cwc-lib)
 
 ***
 
