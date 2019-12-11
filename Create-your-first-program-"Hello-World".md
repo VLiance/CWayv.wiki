@@ -1,4 +1,4 @@
-In a text editor, make a file with the extension .cwMake
+In a text editor, make a file with this content:
 
 ```diff
 ;First, set a Toolchain, (VLianceTool/LibRT) is the default one
@@ -21,3 +21,6 @@ In a text editor, make a file with the extension .cwMake
 ;Launch the resulted binary with default parameter
 -#Run
 ````
+Then save to a file with the extension .cwMake (e.g. **HelloWorld.cwMake**)
+
+
