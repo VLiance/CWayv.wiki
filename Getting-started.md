@@ -6,6 +6,8 @@ _Note: We suggest to put it somewhere with a path that was not too long, with no
 
 On the first use of **Cwc.exe**, it will associate "make files" (all the files with extention _**.cwMake**_).
 
+_You can also perform the file association in the "Config" menu:_
+![](https://github.com/VLiance/CWayv/blob/master/wiki_rc/Config.png)
+
 These files type are used to build a project, usually executing a **cwMake** file will build your final binary, without hassle, getting and configuring the required _ToolChain_ and _Libs_ for you.
 
-![](https://github.com/VLiance/CWayv/blob/master/wiki_rc/Config.png)
