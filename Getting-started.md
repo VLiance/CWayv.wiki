@@ -16,9 +16,7 @@ Now you can try some C++ projects using Cwc [here](https://github.com/cwc-lib)
 Cwc is a generic tool for multiple language. 
 On the other hand, **_C~_** require is Standard Lib [**GZE**](https://github.com/VLiance/GZE) which also include the language compiler. But don't worry, Cwc manage all of this for you.
 
-
-
-
+Try some C~ projects using Cwc [here](https://github.com/cwc-gze)
 
 ***
 ### [Create your first program "Hello World" >>](https://github.com/VLiance/CWayv/wiki/Create-your-first-program-%22Hello-World%22)
