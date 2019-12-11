@@ -2,9 +2,9 @@ First to build some **_C~_**, you need the Cwc compiler.
 
 Just clone the last [Cwc version](https://github.com/VLiance/Cwc.git) or grab a [Stable release](https://github.com/VLiance/Cwc/releases)
  
-_Note: We suggest to put it somewhere with a path that was not too long, with no 'white space' and that have enough space to extract the Toolchains._
+_Note: We suggest to put it somewhere with a path that was not too long, with no 'white space' and that have enough disk space available to extract the Toolchains._
 
-On the first use of **Cwc.exe**, it will associate makefiles: all the files with extention _**.cwMake**_. 
+On the first use of **Cwc.exe**, it will associate "make files" (all the files with extention _**.cwMake**_).
 
 These files type are used to build a project, usually executing a **cwMake** file will build your final binary, without hassle, getting and configuring the required _ToolChain_ and _Libs_ for you.
 
