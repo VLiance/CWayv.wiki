@@ -29,5 +29,13 @@ Each instruction is like a **standard compiler command line**, usually see in C+
 
 See the [Cwc Wiki](https://github.com/VLiance/Cwc/wiki) to get more information on those instructions
 
+Now we need to specify our **C~ Entry Point** and our **Lib Folder**.
+Each C~ projets is considered as a **Library Module**, this modularity allows to plug & play any project easily.
+
+So first thing to do is to make a folder with our Lib Name, here in the cwMake we put Lib(Demo) as folder(Lib):
+`-L src_(Demo)/ -e src_(Demo)/MainEntry.cw `
+
+**-L** Specify the folder lib and in parenthesis his name, here we put "Demo"
+**-e** Specify the entry point file. Any depandant file from this one will be auto-builded
 
 
