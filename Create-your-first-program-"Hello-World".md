@@ -1,4 +1,4 @@
-In a text editor, make a file with this content:
+In a text editor, make a file with these build instructions:
 
 ```diff
 ;First, set a Toolchain, (VLianceTool/LibRT) is the default one
@@ -27,6 +27,7 @@ This is a list of sequential instructions to build your project.
 
 Each instruction is like a **standard compiler command line**, usually see in C++ compiler like GCC, Clang, but with some important additions: building files by folder, using variables, looking for modified files and its dependencies and some directives.
 
-## Step by Step
+See the [Cwc Wiki](https://github.com/VLiance/Cwc/wiki) to get more information on those instructions
+
 
 
