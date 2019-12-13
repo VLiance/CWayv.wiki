@@ -39,3 +39,5 @@ So first thing to do is to make a folder with our Lib Name, here in the cwMake w
 *  **-e** Specify the entry point file. Any dependent file from this one will be automatically builded
 
 Then we can create our first C~ file with a text editor: "MainEntry.cw" in the "src_(Demo)" folder
+
+
