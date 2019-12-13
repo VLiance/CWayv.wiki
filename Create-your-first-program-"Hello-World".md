@@ -35,7 +35,8 @@ Each C~ projets is considered as a **Library Module**, this modularity allows to
 So first thing to do is to make a folder with our Lib Name, here in the cwMake we put Lib(Demo) as folder(Lib):
 `-L src_(Demo)/ -e src_(Demo)/MainEntry.cw `
 
-**-L** Specify the folder lib and in parenthesis his name, here we put "Demo"
-**-e** Specify the entry point file. Any depandant file from this one will be auto-builded
+
+*  **-L** Specify the folder lib and in parenthesis his name, here we put "Demo"
+*  **-e** Specify the entry point file. Any dependent file from this one will be automatically builded
 
 
