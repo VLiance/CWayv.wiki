@@ -1,3 +1,8 @@
+Here is the structure of our first program that we will create:
+
+![](https://github.com/VLiance/CWayv/blob/master/wiki_rc/HelloWorldTreeView_2.PNG)
+
+
 In a text editor, make a file with these build instructions:
 
 ```diff
@@ -41,5 +46,3 @@ So first thing to do is to make a folder with our Lib Name, here in the cwMake w
 *  **-e** Specify the entry point file. Any dependent file from this one will be automatically builded
 
 Then we can create our first C~ file with a text editor: "MainEntry.cw" in the "src_(Demo)" folder
-
-
