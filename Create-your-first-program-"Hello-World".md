@@ -69,7 +69,7 @@ Now you can double click on the **HelloWorld.cwMake** and
 
 ![](https://github.com/VLiance/CWayv/blob/master/wiki_rc/AutoDownload.PNG)
 
-## That all!
+## That's all!
 
 
 
