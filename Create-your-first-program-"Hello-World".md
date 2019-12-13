@@ -32,7 +32,7 @@ See the [Cwc Wiki](https://github.com/VLiance/Cwc/wiki) to get more information 
 Now we need to specify our **C~ Entry Point** and our **Lib Folder**.
 Each C~ projets is considered as a **Library Module**, this modularity allows to plug & play any project easily.
 
-So first thing to do is to make a folder with our Lib Name, here in the cwMake we put Lib(Demo) as folder(Lib):
+So first thing to do is to make a folder with our Lib Name, here in the cwMake we put "Lib(Demo)":
 `-L src_(Demo)/ -e src_(Demo)/MainEntry.cw `
 
 
