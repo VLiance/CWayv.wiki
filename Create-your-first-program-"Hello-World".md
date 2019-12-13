@@ -45,4 +45,20 @@ So first thing to do is to make a folder with our Lib Name, here in the cwMake w
 *  **-L** Specify the folder lib and in parenthesis his name, here we put "Demo"
 *  **-e** Specify the entry point file. Any dependent file from this one will be automatically builded
 
-Then we can create our first C~ file with a text editor: "MainEntry.cw" in the "src_(Demo)" folder
+Then we can create our first C~ file with a text editor "MainEntry.cw" in the "src_(Demo)" folder
+
+Inside we can create our first class like this:
+```haxe
+import GZ.EntryPoint;
+
+public class MainEntry extends EntryPoint {
+
+	public function MainEntry():Int {
+
+		Debug.fTrace("Hello GZE!");
+		
+		return 0;
+	}
+	
+}
+```
