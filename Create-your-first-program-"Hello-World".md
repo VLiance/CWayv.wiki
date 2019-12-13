@@ -1,6 +1,6 @@
 Here is the structure of our first program that we will create:
 
-![](https://github.com/VLiance/CWayv/blob/master/wiki_rc/HelloWorldTreeView_4.PNG)
+![](https://github.com/VLiance/CWayv/blob/master/wiki_rc/HelloWorldTreeView_4.png)
 
 
 In a text editor, make a file with these build instructions:
