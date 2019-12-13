@@ -62,3 +62,14 @@ public class MainEntry extends EntryPoint {
 	
 }
 ```
+Your app need to know where to begin, so the you need to extends the "EntryPoint" class.
+
+Now you can double click on the **HelloWorld.cwMake** and
+[Cwc](https://github.com/VLiance/Cwc) will get all the required lib and toolchain for you, build all the files and run your first app.
+
+![](https://github.com/VLiance/CWayv/blob/master/wiki_rc/AutoDownload.PNG)
+
+## That all!
+
+
+
