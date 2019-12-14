@@ -77,7 +77,7 @@ Because our app have no graphical interface, for now, only a textual output will
 
 ***
 ### [Create your first graphical application >>](https://github.com/VLiance/CWayv/wiki/Create-your-first-program-%22Hello-World%22)
-#### [<< Create your first program "Hello-World"](https://github.com/VLiance/CWayv/wiki/Create-your-first-program-%22Hello-World%22) 
+#### [<< Getting started)](https://github.com/VLiance/CWayv/wiki/Getting-started) 
 ***
 
 
