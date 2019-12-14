@@ -69,7 +69,11 @@ Now you can double click on the **HelloWorld.cwMake** and
 
 ![](https://github.com/VLiance/CWayv/blob/master/wiki_rc/AutoDownload.PNG)
 
+Because our app have no graphical interface, for now, we will see a textual output appearing in the Cwc Console:
+![](https://github.com/VLiance/CWayv/blob/master/wiki_rc/HelloWorld_Result.png)
+
 ## That's all!
+
 
 
 
