@@ -71,3 +71,7 @@ public thread<ThreadItf> MainInterface extends Interface {
 	
 }	
 ```
+**Result:**
+
+![](https://github.com/VLiance/CWayv/blob/master/wiki_rc/FirstWindow.png)
+***
