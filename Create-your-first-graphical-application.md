@@ -128,7 +128,7 @@ public class DemoRoll extends Clip {
 	//!Updated each frame, parents before
 	override public function fUpdateParentToChild():Void {
 	
-		//! -----Rotation ----- (0.0 = Normal, PI/2.0 = 90deg,  PI = 180deg ) *All in radian
+		//! -- Rotation -- [in radian] (0.0 = Normal, PI/2.0 = 90deg,  PI = 180deg ) 
 		oImg.vRot.nPitch = oImg.vRot.nPitch + 0.005;
 		oImg.vRot.nRoll  = oImg.vRot.nRoll  + 0.008;
 	}
