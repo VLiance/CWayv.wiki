@@ -45,5 +45,29 @@ _Now our **MainInterface**_ -> Create a new file **MainEntry.cw**  next to **Mai
 ***
 
 Inside we can put this code:
+```haxe
+import GZ.Sys.ThreadItf;
 
+public thread<ThreadItf> MainInterface extends Interface {
+	
+	public function MainInterface( _oThreadItf : ThreadItf ):Void {
+	
+		//!New thread started, this and subclass are isolated for thread safety
+		
+		//!Select rendering on GPU on CPU
+		bGpuDraw = false;
+		
+		//Extends Class Parameters
+		Interface(_oThreadItf, "GroundZero", 800, 600);
 
+		//Create a new windows interface
+		fCreateInterface();
+	}
+
+	override public function fWinStart():Void {
+		
+		Debug.fPass(" ---- My First GZE Graphical Window ----");
+	}
+	
+}	
+```
