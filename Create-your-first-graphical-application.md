@@ -1,3 +1,4 @@
+***
 From our previous project ["Hello World"](https://github.com/VLiance/CWayv/wiki/Create-your-first-program-%22Hello-World%22), we will build a portable GUI.
 
 ***
@@ -9,7 +10,8 @@ Generally, we don't want that our Interface **block** execution from the rest of
 In **C~**, **Threads** are created by design. So a Class can be a **Thread by itself**, and thus eliminate most of the multithreading problem. Thereby we do not face problems like **Datarace**, because our class will be isolated. But not completely, we also want to be able to communicate with other threads.
 
 ***
-_Now the code_
+_Now the code_ -> Editing **MainEntry.cw**
+***
 
 First we import the required Class. We need **ThreadExt**, an external view of a thread class. Also our Class interface that we will create, named **"MainInterface"**
 
@@ -39,10 +41,8 @@ public class MainEntry extends EntryPoint {
 ```
 
 ***
-_Now our MainInterface_
+_Now our **MainInterface**_ -> Create a new file **MainEntry.cw**  next to **MainEntry.cw**.
 ***
-
-Create a new file **MainInterface.cw** next to **MainEntry.cw**.
 
 Inside we can put this code:
 
