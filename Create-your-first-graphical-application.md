@@ -2,14 +2,14 @@ From our previous project ["Hello World"](https://github.com/VLiance/CWayv/wiki/
 
 ***
 
-First we want to create an **Interface ** to show our graphics. Interface depends on platform, but it most likely a Window.
+First we want to create an **Interface** to show our graphics. Interface depends on platform, but it most likely a Window.
 
-Generally, we don't want that our Interface **block** execution of the rest our application. So here come the **Threading concept**.
+Generally, we don't want that our Interface **block** execution from the rest of our application. So here come the **Threading concept**.
 
-In **C~**, **Threads** are created by design. So a Class can be a **Thread by itself**, and thus eliminate most of the multithreading problem. So we do not face problems like **Datarace** because our class will be isolated. But not completely, we also want to be able to communicate with other thread.
+In **C~**, **Threads** are created by design. So a Class can be a **Thread by itself**, and thus eliminate most of the multithreading problem. So we do not face problems like **Datarace** because our class will be isolated. But not completely, we also want to be able to communicate with other threads.
 
 ***
-Now the code
+_Now the code_
 
 First we import the required Class. We need **ThreadExt**, an external view of a thread class. Also our Class interface that we will create named **"MainInterface"**
 
@@ -17,5 +17,24 @@ First we import the required Class. We need **ThreadExt**, an external view of a
 import GZ.Base.Thread.ThreadExt;
 import Demo.MainInterface;
 ```
-_Note: import never have relative path to easily change a file location_
+_Note: **import** never have relative path to easily be able to change a file location and reduce refactoring_
+
+Next in the Class Body, we create a variable ThreadExt and a new Class 
+
+```haxe
+public class MainEntry extends EntryPoint {
+
+	public var oThread: ThreadExt; //Object Variable of our Class
+
+	public function MainEntry():Int {
+
+		Debug.fTrace("Hello GZE!");
+		
+		oThread = new MainInterface(); //Create our Class Interface
+		
+		return 1; //We return "1" (true) to continue execution
+	}
+	
+}
+```
 
