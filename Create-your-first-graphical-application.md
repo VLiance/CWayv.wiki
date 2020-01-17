@@ -76,7 +76,7 @@ public thread<ThreadItf> MainInterface extends Interface {
 
 ![](https://github.com/VLiance/CWayv/blob/master/wiki_rc/FirstWindow.png)
 
-_In console output between brackets we can see in which thread ID we print message, here we have two different thread: 0 and 1_
+_In console output, between brackets, we can see in which thread ID we print message, here we have two different thread: 0 and 1_
 ***
 
 **GZE** can either render on GPU and CPU, for best compatibility, we choose to render on CPU for now.
