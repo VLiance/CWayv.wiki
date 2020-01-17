@@ -6,12 +6,12 @@ First we want to create an **Interface** to show our graphics. Interface depends
 
 Generally, we don't want that our Interface **block** execution from the rest of our application. So here come the **Threading concept**.
 
-In **C~**, **Threads** are created by design. So a Class can be a **Thread by itself**, and thus eliminate most of the multithreading problem. So we do not face problems like **Datarace** because our class will be isolated. But not completely, we also want to be able to communicate with other threads.
+In **C~**, **Threads** are created by design. So a Class can be a **Thread by itself**, and thus eliminate most of the multithreading problem. Thereby we do not face problems like **Datarace**, because our class will be isolated. But not completely, we also want to be able to communicate with other threads.
 
 ***
 _Now the code_
 
-First we import the required Class. We need **ThreadExt**, an external view of a thread class. Also our Class interface that we will create named **"MainInterface"**
+First we import the required Class. We need **ThreadExt**, an external view of a thread class. Also our Class interface that we will create, named **"MainInterface"**
 
 ```haxe
 import GZ.Base.Thread.ThreadExt;
@@ -37,4 +37,13 @@ public class MainEntry extends EntryPoint {
 	
 }
 ```
+
+***
+_Now our MainInterface_
+***
+
+Create a new file **MainInterface.cw** next to **MainEntry.cw**.
+
+Inside we can put this code:
+
 
