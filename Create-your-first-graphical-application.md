@@ -160,3 +160,10 @@ You will now see a 3d rotating square with a Red color:
 ## [Try it HERE](https://vliance.github.io/CWayv/WebGL/BoxAnimated/App.html)
 ![](https://github.com/VLiance/CWayv/blob/master/wiki_rc/Box_Animated.png)
 ***
+
+The complete project is [here](https://github.com/cwc-gze/GZE_HelloGUI)
+
+***
+### [TODO >>](https://github.com/VLiance/CWayv/wiki/TODO)
+#### [<< Create your first program "Hello World"](https://github.com/VLiance/CWayv/wiki/Create-your-first-program-%22Hello-World%22)
+***
