@@ -5,6 +5,24 @@ From our previous project ["Hello GZE GUI"](https://github.com/VLiance/CWayv/wik
 
 First we want to 
 
+
+***
+Modify **Scene.cw** , add some these import:
+***
+```haxe
+import GZ.Gfx.Clip.Img;
+import GZ.File.RcImg;
+```
+
+***
+In the _**Scene**_ function body, replace the line of our Box creation by an Image instead.
+***
+```haxe
+//oObj = new Box(this, 300,300,  200,200,    5);
+
+//!New Image Object:    X ,Y,       Resource File
+oObj = new Img(this, 400.0, 300.0, "Exe|Rc/Tf.png");
+```
 ***
 ### [TODO >>](https://github.com/VLiance/CWayv/wiki/TODO)
 #### [<< Create your first graphical application](https://github.com/VLiance/CWayv/wiki/Create-your-first-graphical-application)
