@@ -153,4 +153,8 @@ Here we modify the vector propriety of our object, also GZE have build-in easing
 		oObj.vRot.nRoll  = oObj.vRot.nRoll  + 0.008;
 	}
 ```
+***
+You will now see a 3d rotating square with a Red color:
 
+![](https://github.com/VLiance/CWayv/blob/master/wiki_rc/Box_Animated.png)
+***
