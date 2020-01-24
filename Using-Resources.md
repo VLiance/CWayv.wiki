@@ -28,3 +28,6 @@ oObj = new Img(this, 400.0, 300.0, "Exe|Rc/Tf.png");
 #### [<< Create your first graphical application](https://github.com/VLiance/CWayv/wiki/Create-your-first-graphical-application)
 ***
 
+Here a resource object is created from a this path: "Exe|Rc/Tf.png". Before the pipe delimiter '|', it's the resource location. "Exe" means that the resource is relative to our executable path. 
+
+ 
