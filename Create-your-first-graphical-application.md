@@ -164,6 +164,6 @@ You will now see a 3d rotating square with a Red color:
 The complete project is [here](https://github.com/cwc-gze/GZE_HelloGUI)
 
 ***
-### [TODO >>](https://github.com/VLiance/CWayv/wiki/TODO)
+### [Using Resources >>](https://github.com/VLiance/CWayv/wiki/Using-Resources)
 #### [<< Create your first program "Hello World"](https://github.com/VLiance/CWayv/wiki/Create-your-first-program-%22Hello-World%22)
 ***
