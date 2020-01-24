@@ -103,9 +103,8 @@ public class Scene extends Clip {
 		oObj = new Box(this, 300,300,  200,200,    5);
 	}
 }
+```
 
 **Result:**
 
 ![](https://github.com/VLiance/CWayv/blob/master/wiki_rc/Box.png)
-
-```
