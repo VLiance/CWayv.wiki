@@ -84,7 +84,7 @@ _In console output, between brackets, we can see in which thread ID we print mes
 ***
 _**What about a first scene?**_ -> Create a new file **Scene.cw**  next to _MainInterface.cw_.
 ***
-Let's put something interesting in our Window, like a image.
+Let's put something interesting in our Window, like some vector graphics.
 
 In our new file, put this code:
 ```haxe
@@ -108,3 +108,4 @@ public class Scene extends Clip {
 **Result:**
 
 ![](https://github.com/VLiance/CWayv/blob/master/wiki_rc/Box.png)
+
