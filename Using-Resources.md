@@ -32,8 +32,24 @@ oObj = new Img(this, 400.0, 300.0, "Exe|Rc/Tf.png");
 
 Here a resource object is created from a this path: **"Exe|Rc/Tf.png"**. Before the pipe delimiter **'|'**, it's the resource location. **"Exe"** means that the resource is **relative** to our **executable path**. 
 
+But we don't have this file after our executable is generated in the "_out" folder
+***
+Edit the make file _**Make_For_Windows.cwMake**_ to add the resources in the final directory. Add this command just before the link stage
+***
+```diff
+>
+;We copy the resources to the final output directory (To be accessible from the application)
+-#Copy src_(Demo)/RcExe _out/{_sPlatform}_{_sOpt}/Rc/
+>
+;Take all object file in the output folder and link them to make a binary
+...
+```
 
+## [Try it HERE](https://vliance.github.io/CWayv/WebGL/BoxAnimated/App.html)
 ![](https://github.com/VLiance/CWayv/blob/master/wiki_rc/HelloRc/ImgCreation.png)
+***
+
+The complete project is [here](https://github.com/cwc-gze/GZE_HelloRc)
 
 ***
 ### [TODO >>](https://github.com/VLiance/CWayv/wiki/TODO)
